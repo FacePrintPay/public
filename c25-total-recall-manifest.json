@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/public",
+  "stack": [
+    ".md(3)",
+    ".yml(3)",
+    ".html(3)",
+    ".json(2)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 public | Constellation-25",
+  "file_count": 14,
+  "gh_pages_url": "https://faceprintpay.github.io/public/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/!azure!a!d/microsoft-authentication-library-for-go@v1.4.2/docs/managedidentity_public_api.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/censys/censys-sdk-go@v0.19.1/docs/models/components/dsapublickey.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/censys/censys-sdk-go@v0.19.1/docs/models/components/ecdsapublickey.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/censys/censys-sdk-go@v0.19.1/docs/models/components/rsapublickey.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/censys/censys-sdk-go@v0.19.1/docs/models/components/unrecognizedpublickey.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/censys/censys-sdk-go@v0.19.1/docs/models/components/rippledpublicresults.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/weppos/publicsuffix-go@v0.50.3-0.20260104170930-90713dec78f2/AGENTS.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/weppos/publicsuffix-go@v0.50.3-0.20260104170930-90713dec78f2/CHANGELOG.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/weppos/publicsuffix-go@v0.50.3-0.20260104170930-90713dec78f2/CLAUDE.md",
+    "recovered://ALL-FILES/termux_home/go/pkg/mod/github.com/weppos/publicsuffix-go@v0.50.3-0.20260104170930-90713dec78f2/CONTRIBUTING.md"
+  ],
+  "synced_at": "2026-12-21T21:25:08.114952"
+}
